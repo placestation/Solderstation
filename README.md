@@ -23,3 +23,9 @@ pio device monitor      # serial console (115200 baud)
 ```
 
 Target environment: `esp32s3_devkit` (see `platformio.ini`).
+
+## License
+
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE) — free to
+use, modify, and share for noncommercial purposes. Commercial use requires a
+separate license from Placestation.
